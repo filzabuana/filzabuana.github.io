@@ -53,6 +53,21 @@
     "image": "/images/projects/study-program.png"
   },
   {
+    "id": "onmipa-math-garden",
+    "title": "ONMIPA-PT Math Digital Garden",
+    "description": "A comprehensive digital garden for ONMIPA-PT Mathematics, featuring problem solutions, core domain topic notes, and strategic preparation tips & tricks.",
+    "category": "Web Application",
+    "tags": [
+      "Astro",
+      "MDX",
+      "KaTeX"
+    ],
+    "github": "",
+    "demo": "https://onmipa.filzabuana.id",
+    "is_featured": false,
+    "image": "/images/projects/onmipa.png"
+  },
+  {
     "id": "instagram-mockup",
     "title": "Instagram Design & Preview Mockup Tool",
     "description": "Interactive web tool to preview, design, and prototype Instagram content including Feed posts, Reels, and Stories.",
