@@ -247,10 +247,10 @@ onMounted(() => {
               <span>Games</span>
             </RouterLink>
 
-            <a href="https://matematika.filzabuana.id" target="_blank" rel="noopener noreferrer"
+            <a href="https://onmipa.filzabuana.id" target="_blank" rel="noopener noreferrer"
                class="flex items-center gap-1.5 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-500/5 rounded-xl border border-transparent text-xs font-medium transition-all duration-300">
               <BookOpen class="w-3.5 h-3.5 text-sky-500" />
-              <span>Math Blog</span>
+              <span>ONMIPA</span>
               <ExternalLink class="w-3 h-3 opacity-60" />
             </a>
 
@@ -328,11 +328,11 @@ onMounted(() => {
             <span>Games</span>
           </RouterLink>
 
-          <a href="https://matematika.filzabuana.id" target="_blank" rel="noopener noreferrer"
+          <a href="https://onmipa.filzabuana.id" target="_blank" rel="noopener noreferrer"
              class="flex items-center justify-between px-4 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-500/5 text-sm font-medium transition-colors">
             <div class="flex items-center gap-2">
               <BookOpen class="w-4 h-4 text-sky-500" />
-              <span>Math Blog</span>
+              <span>ONMIPA</span>
             </div>
             <ExternalLink class="w-3.5 h-3.5 opacity-60" />
           </a>
