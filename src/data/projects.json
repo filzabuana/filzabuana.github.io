@@ -30,7 +30,7 @@
       "MySQL"
     ],
     "github": "",
-    "demo": "https://resiskom.filzabuana.id/lab",
+    "demo": "https://lab.resiskom.id",
     "is_featured": true,
     "image": "/images/projects/inventaris-lab.png"
   },
@@ -45,12 +45,12 @@
       "Inertia.js",
       "Tailwind CSS",
       "MySQL",
-      "Filament v4"
+      "Filament v5"
     ],
     "github": "",
-    "demo": "https://resiskom.filzabuana.id",
+    "demo": "https://resiskom.fmipa.untan.ac.id",
     "is_featured": false,
-    "image": "/images/projects/study-program.png"
+    "image": "/images/projects/study-program.jpg"
   },
   {
     "id": "onmipa-math-garden",
@@ -135,5 +135,41 @@
     "demo": "https://filzabuana.id",
     "is_featured": false,
     "image": "/images/projects/personal-hub.png"
+  },
+  {
+    "id": "langitkas",
+    "title": "LangitKas — Personal Finance Tracker",
+    "description": "Mobile-first PWA for tracking personal and household finances with multi-wallet balances, budgets, recurring plans, charts, and Google Sheets sync.",
+    "category": "Web Application",
+    "tags": [
+      "Alpine.js",
+      "Tailwind CSS",
+      "Chart.js",
+      "Google Apps Script",
+      "Google Sheets",
+      "PWA"
+    ],
+    "github": "https://github.com/filzabuana/pencatat-keuangan",
+    "demo": "",
+    "is_featured": false,
+    "image": "/images/projects/langitkas.jpg"
+  },
+  {
+    "id": "pomosheets",
+    "title": "PomoSheets — Pomodoro & Task Sync",
+    "description": "Offline-first Pomodoro timer and task list with custom intervals, SVG progress ring, Web Audio alerts, dark/light theme, and automatic Google Sheets sync.",
+    "category": "Utility Tools",
+    "tags": [
+      "Vue 3",
+      "Vite",
+      "LocalStorage",
+      "Google Apps Script",
+      "Google Sheets",
+      "Web Audio API"
+    ],
+    "github": "https://github.com/filzabuana/pomodoro",
+    "demo": "https://pomodoro.filzabuana.id",
+    "is_featured": false,
+    "image": "/images/projects/pomosheets.jpg"
   }
 ]

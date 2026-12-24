@@ -210,7 +210,7 @@ const getCategoryColor = (cat) => {
             <a :href="featuredProject.demo" target="_blank" rel="noopener noreferrer" 
                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 text-white font-medium text-xs hover:bg-blue-500 transition-colors shadow-md shadow-blue-500/20">
               <ExternalLink class="w-4 h-4" />
-              <span>Visit Live Website (resiskom.filzabuana.id/lab)</span>
+              <span>Visit Live Website (lab.resiskom.id)</span>
             </a>
           </div>
         </div>
